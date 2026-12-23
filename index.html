@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wildstone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="gameWrap">
+    <canvas id="game" width="1280" height="720" aria-label="Wildstone game"></canvas>
+    <div id="hud">
+      <div id="brand"><b>WILDSTONE</b><span>survive · delve · forge</span></div>
+      <div id="tips">A/D move &nbsp; W/Space jump &nbsp; Click mine/attack &nbsp; Right-click place</div>
+      <div id="hearts"></div>
+      <div id="hotbar"></div>
+      <div id="toast"></div>
+    </div>
+    <div id="start" class="panel">
+      <div class="logo">WILDSTONE</div>
+      <p>A tiny sandbox adventure. Cut through the earth, gather stone and ore, make a better blade, and survive the dark.</p>
+      <button id="play">Enter the wilds</button>
+      <small>Tip: press 1–6 to choose a tool or block. Press E for crafting.</small>
+    </div>
+    <div id="craft" class="panel hidden">
+      <h2>Field crafting <span>press E to close</span></h2>
+      <div id="recipes"></div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
